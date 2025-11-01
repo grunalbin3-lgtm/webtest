@@ -1,0 +1,236 @@
+```html
+<!DOCTYPE html>
+<html lang="de">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Vielen Dank! – Mehr Mitglieder</title>
+  <style>
+    :root {
+      --blue-900: #1e3a8a;
+      --blue-800: #1e40af;
+      --indigo-900: #312e81;
+      --yellow-400: #fbbf24;
+      --green-500: #10b981;
+      --red-600: #dc2626;
+      --orange-600: #ea580c;
+      --gray-50: #f9fafb;
+      --gray-100: #f3f4f6;
+      --gray-200: #e5e7eb;
+      --gray-500: #6b7280;
+      --gray-600: #4b5563;
+      --gray-700: #374151;
+      --gray-900: #111827;
+      --white: #ffffff;
+    }
+
+    * {
+      margin: 0;
+      padding: 0;
+      box-sizing: border-box;
+      font-family: -apple-system, BlinkMacSystemFont, 'Segoe UI', Roboto, sans-serif;
+    }
+
+    body {
+      background: linear-gradient(to bottom right, var(--gray-50), var(--gray-100));
+      color: var(--gray-900);
+      line-height: 1.6;
+    }
+
+    .container {
+      width: 100%;
+      max-width: 1200px;
+      margin: 0 auto;
+      padding: 0 1rem;
+    }
+
+    .btn {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 0.75rem;
+      font-weight: 700;
+      border-radius: 0.75rem;
+      padding: 1rem 2rem;
+      text-decoration: none;
+      cursor: pointer;
+      transition: all 0.3s ease;
+      border: none;
+      font-size: 1.125rem;
+    }
+
+    .btn-primary {
+      background: var(--yellow-400);
+      color: var(--gray-900);
+    }
+
+    .btn-primary:hover {
+      transform: scale(1.03);
+      box-shadow: 0 10px 25px -5px rgba(0,0,0,0.1);
+    }
+
+    .grid {
+      display: grid;
+      gap: 2rem;
+    }
+
+    @media (min-width: 768px) {
+      .grid-2 { grid-template-columns: repeat(2, 1fr); }
+      .grid-3 { grid-template-columns: repeat(3, 1fr); }
+    }
+
+    .icon {
+      width: 2rem;
+      height: 2rem;
+      display: inline-block;
+      vertical-align: middle;
+    }
+
+    .section {
+      padding: 4rem 0;
+    }
+
+    .text-center { text-align: center; }
+    .font-bold { font-weight: 700; }
+    .mb-4 { margin-bottom: 1rem; }
+    .mb-6 { margin-bottom: 1.5rem; }
+    .mb-8 { margin-bottom: 2rem; }
+    .mt-4 { margin-top: 1rem; }
+    .mt-6 { margin-top: 1.5rem; }
+    .mt-8 { margin-top: 2rem; }
+    .py-4 { padding-top: 1rem; padding-bottom: 1rem; }
+    .px-4 { padding-left: 1rem; padding-right: 1rem; }
+    .rounded-lg { border-radius: 0.5rem; }
+    .rounded-xl { border-radius: 0.75rem; }
+    .shadow-md { box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1); }
+    .shadow-lg { box-shadow: 0 10px 15px -3px rgba(0,0,0,0.1); }
+    .text-lg { font-size: 1.125rem; }
+    .text-xl { font-size: 1.25rem; }
+    .text-2xl { font-size: 1.5rem; }
+    .text-3xl { font-size: 1.875rem; }
+    .text-4xl { font-size: 2.25rem; }
+    .text-5xl { font-size: 3rem; }
+
+    .video-placeholder {
+      background: linear-gradient(135deg, #667eea 0%, #764ba2 100%);
+      border-radius: 1rem;
+      aspect-ratio: 16/9;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      color: white;
+      font-size: 1.5rem;
+      font-weight: bold;
+      margin: 0 auto 2rem;
+      max-width: 800px;
+    }
+
+    .testimonial-card {
+      background: white;
+      padding: 1.5rem;
+      border-radius: 0.75rem;
+      box-shadow: 0 4px 6px -1px rgba(0,0,0,0.1);
+    }
+
+    .stars {
+      color: var(--yellow-400);
+      margin-bottom: 1rem;
+      font-size: 1.25rem;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Hero -->
+  <section style="background: linear-gradient(to right, var(--blue-900), var(--blue-800), var(--indigo-900)); color: white; padding: 5rem 0;">
+    <div class="container text-center">
+      <svg class="icon" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="width: 4rem; height: 4rem; margin: 0 auto 1.5rem;">
+        <path d="M5 13l4 4L19 7"></path>
+      </svg>
+      <h1 class="text-4xl md:text-5xl font-bold mb-4">Vielen Dank für dein Vertrauen!</h1>
+      <p class="text-xl md:text-2xl mb-6">Wir freuen uns riesig auf unser kostenloses Strategiegespräch mit dir.</p>
+      <p class="text-lg opacity-90">Du erhältst in Kürze eine Bestätigungs-E-Mail mit allen Details.</p>
+    </div>
+  </section>
+
+  <!-- Video Thank You -->
+  <section class="section" style="background: white;">
+    <div class="container text-center">
+      <h2 class="text-3xl font-bold mb-6">Ein persönliches Danke von unserem Team</h2>
+      <div class="video-placeholder">
+        🎥 Persönliche Dankesnachricht<br />(Video wird hier eingefügt)
+      </div>
+      <p class="text-gray-600 max-w-2xl mx-auto">
+        In diesem Video erklären wir, was du in unserem Strategiegespräch erwarten kannst und wie wir gemeinsam dein Gym zum nächsten Level bringen.
+      </p>
+    </div>
+  </section>
+
+  <!-- Social Proof -->
+  <section class="section" style="background: var(--gray-50);">
+    <div class="container">
+      <h2 class="text-3xl font-bold text-center mb-8">Was andere Studio-Inhaber sagen</h2>
+      <div class="grid grid-1 md:grid-3" style="gap: 2rem;">
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p style="font-style: italic; margin-bottom: 1rem;">"Von 0 auf 37 neue Mitglieder in 6 Wochen – ohne Rabattaktionen!"</p>
+          <p class="font-bold">FitLife Studio, München</p>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p style="font-style: italic; margin-bottom: 1rem;">"Unsere Kündigungsrate sank um 40%, seit wir mit ‚Mehr Mitglieder‘ arbeiten."</p>
+          <p class="font-bold">PowerZone Gym, Zürich</p>
+        </div>
+        <div class="testimonial-card">
+          <div class="stars">★★★★★</div>
+          <p style="font-style: italic; margin-bottom: 1rem;">"Endlich Marketing, das wirklich funktioniert. 28 neue Mitglieder im ersten Monat!"</p>
+          <p class="font-bold">Iron Temple, Wien</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- What's Next -->
+  <section class="section" style="background: white;">
+    <div class="container text-center">
+      <h2 class="text-3xl font-bold mb-6">Was kommt als nächstes?</h2>
+      <div class="grid grid-1 md:grid-3" style="gap: 2rem; max-width: 800px; margin: 0 auto;">
+        <div style="text-align: center;">
+          <div style="width: 3rem; height: 3rem; background: var(--blue-800); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; font-weight: bold;">1</div>
+          <h3 class="font-bold text-lg mb-2">Bestätigungs-E-Mail</h3>
+          <p>Du erhältst innerhalb der nächsten 10 Minuten eine E-Mail mit Terminbestätigung und Kalender-Link.</p>
+        </div>
+        <div style="text-align: center;">
+          <div style="width: 3rem; height: 3rem; background: var(--blue-800); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; font-weight: bold;">2</div>
+          <h3 class="font-bold text-lg mb-2">Strategiegespräch</h3>
+          <p>Wir analysieren dein Studio und erstellen einen maßgeschneiderten Wachstumsplan – kostenlos & unverbindlich.</p>
+        </div>
+        <div style="text-align: center;">
+          <div style="width: 3rem; height: 3rem; background: var(--blue-800); color: white; border-radius: 50%; display: flex; align-items: center; justify-content: center; margin: 0 auto 1rem; font-weight: bold;">3</div>
+          <h3 class="font-bold text-lg mb-2">Mehr Mitglieder</h3>
+          <p>Starte mit unserem bewährten System und gewinne garantiert 20+ neue Mitglieder pro Monat.</p>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Final CTA -->
+  <section class="section" style="background: linear-gradient(to right, var(--green-500), #3b82f6); color: white;">
+    <div class="container text-center">
+      <h2 class="text-3xl md:text-4xl font-bold mb-4">Bereit für mehr Mitglieder in deinem Gym?</h2>
+      <p class="text-xl mb-6 max-w-2xl mx-auto">Garantiert 20+ neue zahlende Mitglieder pro Monat – oder du zahlst nichts.</p>
+      <a href="#" class="btn btn-primary">📞 Noch Fragen? Ruf uns an!</a>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer style="background: var(--gray-900); color: white; padding: 2rem 0; text-align: center;">
+    <div class="container">
+      <p>© 2025 Mehr Mitglieder – Deine Gym Growth Agentur. Alle Rechte vorbehalten.</p>
+      <p style="color: #9ca3af; margin-top: 0.5rem; font-size: 0.875rem;">Garantiert 20+ neue Mitglieder pro Monat oder du zahlst nichts.</p>
+    </div>
+  </footer>
+
+</body>
+</html>
+```
